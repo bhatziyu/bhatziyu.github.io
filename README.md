@@ -1,0 +1,1 @@
+My OLD personal portfolio website showcasing my skills in HTML, CSS, and JavaScript. It features my projects, creative work, and contact details, reflecting my journey as a learner and creator with a focus on clean design, simplicity, and continuous growth in web development.
